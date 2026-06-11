@@ -1,0 +1,16 @@
+Software Engineer
+
+Requirements:
+
+- Go
+- PostgreSQL
+- REST APIs
+- Docker
+- Agile
+
+Preferred:
+
+- AWS
+- Kubernetes
+
+Must have strong communication skills.

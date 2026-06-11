@@ -1,0 +1,26 @@
+{
+  "skill_matches": [
+    {
+      "skill": "Agile",
+      "matched": true,
+      "evidence": "Collaborated within an Agile development environment, contributing to bi-weekly sprint discussions and daily standups while providing insights on technical debt, engineering trade-offs, and AI integration to accelerate product delivery."
+    },
+    {
+      "skill": "PostgreSQL",
+      "matched": true,
+      "evidence": ".NET, C#, WPF, WinUI, MAUI, Blazor, PostgreSQL, and RESTful APIs."
+    },
+    {
+      "skill": "REST APIs",
+      "matched": true,
+      "evidence": "Extended backend RESTful APIs to facilitate development for the AI and Data Science team, and improved data infrastructure implementing safe concurrency patterns to improve existing services."
+    }
+  ],
+  "relevant_experience": [],
+  "relevant_projects": [],
+  "ats_keywords": [
+    "Agile",
+    "PostgreSQL",
+    "REST APIs"
+  ]
+}

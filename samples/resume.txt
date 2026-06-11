@@ -1,0 +1,51 @@
+Tho Vu 
+(306)-321-6589 | Thovu1027@gmail.com | https://www.linkedin.com/in/tho-vu1/ | https://github.com/thovu-1     
+Hi, my name is Tho (Pronounced Ta), I am a Software Developer with 3 years of experience developing and deploying SaaS 
+solutions. I’m always looking for better ways to design, test, and ship software that holds up in the real world.  
+EDUCATION 
+Saskatchewan Polytechnic                     
+Computer Systems Technology Dip.               
+EXPERIENCE 
+Jun. 2022 
+Saskatoon, SK 
+Pulsefire Media Group (Contracted/Part-Time)                       
+Web Developer                                                                                                                                                                              
+Sept. 2023 – May. 2026 
+Remote – Saskatoon, SK 
+▪ Building and maintaining websites for a wide range of industries using Typescript, HTML, CSS, React, and NodeJS  
+▪ Experience setting up and using Jira to track and manage workflows and GitHub for version control. 
+Croptimistic Technology Inc. (Full-Time)                       
+Software Developer                                                                                                                                                                     
+Sept. 2024 – Dec. 2025 
+Hybrid – Saskatoon, SK 
+▪ Built and maintained SaaS features across web, desktop, and mobile in the .NET ecosystem in C#, utilizing WPF, 
+WinUI, MAUI, Blazor, PostgreSQL, and RESTful APIs. 
+▪ Contributed a large portion to a new product, successfully delivered with an aggressive timeline, which became a 
+top revenue driver for the year and reduced operational overhead by automating workflow. This included 
+collaboration across several departments, reporting progress and feedback directly to the CTO and Directors. 
+▪ Optimized front/backend performance through query tuning, cutting load times by up to 80% on high-volume 
+pages querying 70M+ records. 
+▪ Extended backend RESTful APIs to facilitate development for the AI and Data Science team, and improved data 
+infrastructure implementing safe concurrency patterns to improve existing services. 
+▪ Familiar working with AWS and Azure as part of regular CI/CD pipeline workflow. 
+▪ Leveraged AI tooling to accelerate scaffolding, development and troubleshooting processes. 
+▪ Collaborated within an Agile development environment, contributing to bi-weekly sprint discussions and daily 
+standups while providing insights on technical debt, engineering trade-offs, and AI integration to accelerate 
+product delivery. 
+Saskatchewan Polytechnic (R&D Branch Full-Time)            
+Full Stack Developer                                                                                                                                                                     
+Jun. 2022 – Sept. 2023 
+Hybrid – Saskatoon, SK 
+▪ Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, 
+CSS, PHP, Laravel and Selenium. Weekly meetings with Stakeholders, using their feedback to refine the App. 
+▪ Led design and development of all automated tests using Selenium WebDriver and Appium for Web/Mobile with 
+Git for version control in production, testing, and Adminer for local environments. 
+▪ Managed and created various REST APIs in a test-driven environment using Selenium, and Appium with 
+KanbanFlow to stay on track and organized. 
+▪ Improved user load to 10,000 concurrent users after identifying and fixing bottlenecks in API calls. 
+▪ Implemented an automated monitoring and alerting system using Sentry.io 
+PROJECTS | More projects can be found on | https://github.com/thovu-1 
+Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB 
+▪ A web app designed to track finances and progression toward milestones. 
+Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame  
+▪ I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species. 

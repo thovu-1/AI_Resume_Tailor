@@ -1,0 +1,26 @@
+{
+  "required_skills": [
+    "Go",
+    "PostgreSQL",
+    "REST APIs",
+    "Docker",
+    "Agile"
+  ],
+  "preferred_skills": [
+    "AWS",
+    "Kubernetes"
+  ],
+  "technologies": [
+    "Go",
+    "PostgreSQL",
+    "REST APIs",
+    "Docker",
+    "Agile",
+    "AWS",
+    "Kubernetes"
+  ],
+  "soft_skills": [
+    "communication"
+  ],
+  "experience_requirements": []
+}

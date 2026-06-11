@@ -1,0 +1,76 @@
+{
+  "skill_matches": [
+    {
+      "skill": "Web Developer",
+      "matched": true,
+      "evidence": "Building and maintaining websites for a wide range of industries using Typescript, HTML, CSS, React, and NodeJS"
+    },
+    {
+      "skill": "Software Developer",
+      "matched": true,
+      "evidence": "Built and maintained SaaS features across web, desktop, and mobile in the .NET ecosystem in C#, utilizing WPF, WinUI, MAUI, Blazor, PostgreSQL, and RESTful APIs."
+    },
+    {
+      "skill": "Full Stack Developer",
+      "matched": true,
+      "evidence": "Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, CSS, PHP, Laravel and Selenium."
+    },
+    {
+      "skill": "CI/CD",
+      "matched": true,
+      "evidence": "Familiar working with AWS and Azure as part of regular CI/CD pipeline workflow."
+    },
+    {
+      "skill": "AI",
+      "matched": true,
+      "evidence": "Leveraged AI tooling to accelerate scaffolding, development and troubleshooting processes."
+    }
+  ],
+  "relevant_experience": [
+    "Pulsefire Media Group",
+    "Croptimistic Technology Inc.",
+    "Saskatchewan Polytechnic (R\u0026D Branch)"
+  ],
+  "relevant_projects": [
+    "Milestone Tracker",
+    "Shrimp Projects"
+  ],
+  "ats_keywords": [
+    "Software Developer",
+    "Web Developer",
+    "Full Stack Developer",
+    "SaaS",
+    "Typescript",
+    "HTML",
+    "CSS",
+    "React",
+    "NodeJS",
+    "Jira",
+    "GitHub",
+    ".NET",
+    "C#",
+    "WPF",
+    "WinUI",
+    "MAUI",
+    "Blazor",
+    "PostgreSQL",
+    "RESTful APIs",
+    "AWS",
+    "Azure",
+    "CI/CD",
+    "AI",
+    "Agile",
+    "React Native",
+    "Javascript",
+    "PHP",
+    "Laravel",
+    "Selenium",
+    "Appium",
+    "KanbanFlow",
+    "Sentry.io",
+    "MongoDB",
+    "Firebase",
+    "TensorFlow",
+    "PyGame"
+  ]
+}
