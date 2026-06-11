@@ -1,76 +1,342 @@
 {
-  "skill_matches": [
+  "education": [
+    "Saskatchewan Polytechnic",
+    "Computer Systems Technology Dip."
+  ],
+  "experience": [
     {
-      "skill": "Web Developer",
-      "matched": true,
+      "title": "Web Developer",
+      "company": "Pulsefire Media Group",
+      "duration": "Sept. 2023 – May. 2026"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Croptimistic Technology Inc.",
+      "duration": "Sept. 2024 – Dec. 2025"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "Saskatchewan Polytechnic (R\u0026D Branch)",
+      "duration": "Jun. 2022 – Sept. 2023"
+    }
+  ],
+  "skills": [
+    {
+      "skill": "Typescript",
       "evidence": "Building and maintaining websites for a wide range of industries using Typescript, HTML, CSS, React, and NodeJS"
     },
     {
-      "skill": "Software Developer",
-      "matched": true,
+      "skill": "HTML",
+      "evidence": "Building and maintaining websites for a wide range of industries using Typescript, HTML, CSS, React, and NodeJS"
+    },
+    {
+      "skill": "CSS",
+      "evidence": "Building and maintaining websites for a wide range of industries using Typescript, HTML, CSS, React, and NodeJS"
+    },
+    {
+      "skill": "React",
+      "evidence": "Building and maintaining websites for a wide range of industries using Typescript, HTML, CSS, React, and NodeJS"
+    },
+    {
+      "skill": "NodeJS",
+      "evidence": "Building and maintaining websites for a wide range of industries using Typescript, HTML, CSS, React, and NodeJS"
+    },
+    {
+      "skill": "Jira",
+      "evidence": "Experience setting up and using Jira to track and manage workflows and GitHub for version control."
+    },
+    {
+      "skill": "GitHub",
+      "evidence": "Experience setting up and using Jira to track and manage workflows and GitHub for version control."
+    },
+    {
+      "skill": "C#",
       "evidence": "Built and maintained SaaS features across web, desktop, and mobile in the .NET ecosystem in C#, utilizing WPF, WinUI, MAUI, Blazor, PostgreSQL, and RESTful APIs."
     },
     {
-      "skill": "Full Stack Developer",
-      "matched": true,
-      "evidence": "Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, CSS, PHP, Laravel and Selenium."
+      "skill": "WPF",
+      "evidence": "Built and maintained SaaS features across web, desktop, and mobile in the .NET ecosystem in C#, utilizing WPF, WinUI, MAUI, Blazor, PostgreSQL, and RESTful APIs."
     },
     {
-      "skill": "CI/CD",
-      "matched": true,
+      "skill": "WinUI",
+      "evidence": "Built and maintained SaaS features across web, desktop, and mobile in the .NET ecosystem in C#, utilizing WPF, WinUI, MAUI, Blazor, PostgreSQL, and RESTful APIs."
+    },
+    {
+      "skill": "MAUI",
+      "evidence": "Built and maintained SaaS features across web, desktop, and mobile in the .NET ecosystem in C#, utilizing WPF, WinUI, MAUI, Blazor, PostgreSQL, and RESTful APIs."
+    },
+    {
+      "skill": "Blazor",
+      "evidence": "Built and maintained SaaS features across web, desktop, and mobile in the .NET ecosystem in C#, utilizing WPF, WinUI, MAUI, Blazor, PostgreSQL, and RESTful APIs."
+    },
+    {
+      "skill": "PostgreSQL",
+      "evidence": "Built and maintained SaaS features across web, desktop, and mobile in the .NET ecosystem in C#, utilizing WPF, WinUI, MAUI, Blazor, PostgreSQL, and RESTful APIs."
+    },
+    {
+      "skill": "RESTful APIs",
+      "evidence": "Built and maintained SaaS features across web, desktop, and mobile in the .NET ecosystem in C#, utilizing WPF, WinUI, MAUI, Blazor, PostgreSQL, and RESTful APIs."
+    },
+    {
+      "skill": "RESTful APIs",
+      "evidence": "Extended backend RESTful APIs to facilitate development for the AI and Data Science team, and improved data infrastructure implementing safe concurrency patterns to improve existing services."
+    },
+    {
+      "skill": "AWS",
       "evidence": "Familiar working with AWS and Azure as part of regular CI/CD pipeline workflow."
     },
     {
-      "skill": "AI",
-      "matched": true,
+      "skill": "Azure",
+      "evidence": "Familiar working with AWS and Azure as part of regular CI/CD pipeline workflow."
+    },
+    {
+      "skill": "CI/CD",
+      "evidence": "Familiar working with AWS and Azure as part of regular CI/CD pipeline workflow."
+    },
+    {
+      "skill": "AI tooling",
       "evidence": "Leveraged AI tooling to accelerate scaffolding, development and troubleshooting processes."
+    },
+    {
+      "skill": "Agile",
+      "evidence": "Collaborated within an Agile development environment, contributing to bi-weekly sprint discussions and daily standups while providing insights on technical debt, engineering trade-offs, and AI integration to accelerate product delivery."
+    },
+    {
+      "skill": "Typescript",
+      "evidence": "Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, CSS, PHP, Laravel and Selenium."
+    },
+    {
+      "skill": "Javascript",
+      "evidence": "Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, CSS, PHP, Laravel and Selenium."
+    },
+    {
+      "skill": "HTML",
+      "evidence": "Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, CSS, PHP, Laravel and Selenium."
+    },
+    {
+      "skill": "CSS",
+      "evidence": "Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, CSS, PHP, Laravel and Selenium."
+    },
+    {
+      "skill": "PHP",
+      "evidence": "Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, CSS, PHP, Laravel and Selenium."
+    },
+    {
+      "skill": "Laravel",
+      "evidence": "Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, CSS, PHP, Laravel and Selenium."
+    },
+    {
+      "skill": "Selenium",
+      "evidence": "Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, CSS, PHP, Laravel and Selenium."
+    },
+    {
+      "skill": "Selenium WebDriver",
+      "evidence": "Led design and development of all automated tests using Selenium WebDriver and Appium for Web/Mobile with Git for version control in production, testing, and Adminer for local environments."
+    },
+    {
+      "skill": "Appium",
+      "evidence": "Led design and development of all automated tests using Selenium WebDriver and Appium for Web/Mobile with Git for version control in production, testing, and Adminer for local environments."
+    },
+    {
+      "skill": "Git",
+      "evidence": "Led design and development of all automated tests using Selenium WebDriver and Appium for Web/Mobile with Git for version control in production, testing, and Adminer for local environments."
+    },
+    {
+      "skill": "Adminer",
+      "evidence": "Led design and development of all automated tests using Selenium WebDriver and Appium for Web/Mobile with Git for version control in production, testing, and Adminer for local environments."
+    },
+    {
+      "skill": "REST APIs",
+      "evidence": "Managed and created various REST APIs in a test-driven environment using Selenium, and Appium with KanbanFlow to stay on track and organized."
+    },
+    {
+      "skill": "KanbanFlow",
+      "evidence": "Managed and created various REST APIs in a test-driven environment using Selenium, and Appium with KanbanFlow to stay on track and organized."
+    },
+    {
+      "skill": "Sentry.io",
+      "evidence": "Implemented an automated monitoring and alerting system using Sentry.io"
+    },
+    {
+      "skill": "React",
+      "evidence": "Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB: A web app designed to track finances and progression toward milestones."
+    },
+    {
+      "skill": "JavaScript",
+      "evidence": "Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB: A web app designed to track finances and progression toward milestones."
+    },
+    {
+      "skill": "CSS",
+      "evidence": "Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB: A web app designed to track finances and progression toward milestones."
+    },
+    {
+      "skill": "HTML",
+      "evidence": "Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB: A web app designed to track finances and progression toward milestones."
+    },
+    {
+      "skill": "MongoDB",
+      "evidence": "Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB: A web app designed to track finances and progression toward milestones."
+    },
+    {
+      "skill": "React Native",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
+    },
+    {
+      "skill": "Python",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
+    },
+    {
+      "skill": "TensorFlow",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
+    },
+    {
+      "skill": "Tailwind CSS",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to I identify species."
+    },
+    {
+      "skill": "Firebase",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
+    },
+    {
+      "skill": "PyGame",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
     }
   ],
-  "relevant_experience": [
-    "Pulsefire Media Group",
-    "Croptimistic Technology Inc.",
-    "Saskatchewan Polytechnic (R\u0026D Branch)"
+  "projects": [
+    "Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB: A web app designed to track finances and progression toward milestones.",
+    "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
   ],
-  "relevant_projects": [
-    "Milestone Tracker",
-    "Shrimp Projects"
+  "technologies": [
+    {
+      "technology": ".NET",
+      "evidence": "Built and maintained SaaS features across web, desktop, and mobile in the .NET ecosystem in C#, utilizing WPF, WinUI, MAUI, Blazor, PostgreSQL, and RESTful APIs."
+    },
+    {
+      "technology": "AWS",
+      "evidence": "Familiar working with AWS and Azure as part of regular CI/CD pipeline workflow."
+    },
+    {
+      "technology": "Azure",
+      "evidence": "Familiar working with AWS and Azure as part of regular CI/CD pipeline workflow."
+    },
+    {
+      "technology": "CI/CD",
+      "evidence": "Familiar working with AWS and Azure as part of regular CI/CD pipeline workflow."
+    },
+    {
+      "technology": "AI tooling",
+      "evidence": "Leveraged AI tooling to accelerate scaffolding, development and troubleshooting processes."
+    },
+    {
+      "technology": "Agile",
+      "evidence": "Collaborated within an Agile development environment, contributing to bi-weekly sprint discussions and daily standups while providing insights on technical debt, engineering trade-offs, and AI integration to accelerate product delivery."
+    },
+    {
+      "technology": "React Native",
+      "evidence": "Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, CSS, PHP, Laravel and Selenium."
+    },
+    {
+      "technology": "Selenium WebDriver",
+      "evidence": "Led design and development of all automated tests using Selenium WebDriver and Appium for Web/Mobile with Git for version control in production, testing, and Adminer for local environments."
+    },
+    {
+      "technology": "Appium",
+      "evidence": "Led design and development of all automated tests using Selenium WebDriver and Appium for Web/Mobile with Git for version control in production, testing, and Adminer for local environments."
+    },
+    {
+      "technology": "Git",
+      "evidence": "Led design and development of all automated tests using Selenium WebDriver and Appium for Web/Mobile with Git for version control in production, testing, and Adminer for local environments."
+    },
+    {
+      "technology": "Adminer",
+      "evidence": "Led design and development of all automated tests using Selenium WebDriver and Appium for Web/Mobile with Git for version control in production, testing, and Adminer for local environments."
+    },
+    {
+      "technology": "REST APIs",
+      "evidence": "Managed and created various REST APIs in a test-driven environment using Selenium, and Appium with KanbanFlow to stay on track and organized."
+    },
+    {
+      "technology": "KanbanFlow",
+      "evidence": "Managed and created various REST APIs in a test-driven environment using Selenium, and Appium with KanbanFlow to stay on track and organized."
+    },
+    {
+      "technology": "Sentry.io",
+      "evidence": "Implemented an automated monitoring and alerting system using Sentry.io"
+    },
+    {
+      "technology": "React",
+      "evidence": "Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB: A web app designed to track finances and progression toward milestones."
+    },
+    {
+      "technology": "JavaScript",
+      "evidence": "Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB: A web app designed to track finances and progression toward milestones."
+    },
+    {
+      "technology": "CSS",
+      "evidence": "Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB: A web app designed to track finances and progression toward milestones."
+    },
+    {
+      "technology": "HTML",
+      "evidence": "Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB: A web app designed to track finances and progression toward milestones."
+    },
+    {
+      "technology": "MongoDB",
+      "evidence": "Milestone Tracker (Co-Op with Saskatchewan Polytechnic) | React | JavaScript | CSS | HTML | MongoDB: A web app designed to track finances and progression toward milestones."
+    },
+    {
+      "technology": "React Native",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
+    },
+    {
+      "technology": "Python",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
+    },
+    {
+      "technology": "TensorFlow",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
+    },
+    {
+      "technology": "Tailwind CSS",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
+    },
+    {
+      "technology": "Firebase",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
+    },
+    {
+      "technology": "PyGame",
+      "evidence": "Shrimp Projects | React Native | Python | TensorFlow | Tailwind CSS | Firebase | Python | PyGame: I made an app to help keep track of my aquarium tanks, species, and water parameters with ML to identify species."
+    }
   ],
-  "ats_keywords": [
-    "Software Developer",
-    "Web Developer",
-    "Full Stack Developer",
-    "SaaS",
-    "Typescript",
-    "HTML",
-    "CSS",
-    "React",
-    "NodeJS",
-    "Jira",
-    "GitHub",
-    ".NET",
-    "C#",
-    "WPF",
-    "WinUI",
-    "MAUI",
-    "Blazor",
-    "PostgreSQL",
-    "RESTful APIs",
-    "AWS",
-    "Azure",
-    "CI/CD",
-    "AI",
-    "Agile",
-    "React Native",
-    "Javascript",
-    "PHP",
-    "Laravel",
-    "Selenium",
-    "Appium",
-    "KanbanFlow",
-    "Sentry.io",
-    "MongoDB",
-    "Firebase",
-    "TensorFlow",
-    "PyGame"
-  ]
+  "soft_skills": [
+    {
+      "soft_skill": "",
+      "evidence": "Collaborated within an Agile development environment, contributing to bi-weekly sprint discussions and daily standups while providing insights on technical debt, engineering trade-offs, and AI integration to accelerate product delivery."
+    },
+    {
+      "soft_skill": "",
+      "evidence": "Collaborated within an Agile development environment, contributing to bi-weekly sprint discussions and daily standups while providing insights on technical debt, engineering trade-offs, and AI integration to accelerate product delivery."
+    },
+    {
+      "soft_skill": "",
+      "evidence": "Collaborated within an Agile development environment, contributing to bi-weekly sprint discussions and daily standups while providing insights on technical debt, engineering trade-offs, and AI integration to accelerate product delivery."
+    },
+    {
+      "soft_skill": "",
+      "evidence": "Collaborated within an Agile development environment, contributing to bi-weekly sprint discussions and daily standups while providing insights on technical debt, engineering trade-offs, and AI integration to accelerate product delivery."
+    },
+    {
+      "soft_skill": "",
+      "evidence": "Led design and development of all automated tests using Selenium WebDriver and Appium for Web/Mobile with Git for version control in production, testing, and Adminer for local environments."
+    },
+    {
+      "soft_skill": "",
+      "evidence": "Led design and development of all automated tests using Selenium WebDriver and Appium for Web/Mobile with Git for version control in production, testing, and Adminer for local environments."
+    },
+    {
+      "soft_skill": "",
+      "evidence": "Designed and implemented functional components in a React Native App utilizing Typescript, Javascript, HTML, CSS, PHP, Laravel and Selenium."
+    }
+  ],
+  "ats_keywords": null
 }

@@ -3,7 +3,39 @@ package schemas
 var ResumeDataSchema = map[string]interface{}{
 	"type": "object",
 	"properties": map[string]interface{}{
-		"skill_matches": map[string]interface{}{
+		"education": map[string]interface{}{
+			"type": "array",
+			"items": map[string]interface{}{
+				"type": "string",
+			},
+		},
+		"experience": map[string]interface{}{
+			"type": "array",
+			"items": map[string]interface{}{
+				"type": "object",
+				"properties": map[string]interface{}{
+					"title": map[string]interface{}{
+						"type": "string",
+					},
+					"company": map[string]interface{}{
+						"type": "string",
+					},
+					"duration": map[string]interface{}{
+						"type": "string",
+					},
+					"description": map[string]interface{}{
+						"type": "string",
+					},
+				},
+				"required": []string{
+					"title",
+					"company",
+					"duration",
+					"description",
+				},
+			},
+		},
+		"skills": map[string]interface{}{
 			"type": "array",
 			"items": map[string]interface{}{
 				"type": "object",
@@ -11,8 +43,47 @@ var ResumeDataSchema = map[string]interface{}{
 					"skill": map[string]interface{}{
 						"type": "string",
 					},
-					"matched": map[string]interface{}{
-						"type": "boolean",
+					"evidence": map[string]interface{}{
+						"type": "string",
+					},
+				},
+				"required": []string{
+					"skill",
+					"evidence",
+				},
+			},
+		},
+		"projects": map[string]interface{}{
+			"type": "array",
+			"items": map[string]interface{}{
+				"type": "string",
+			},
+		},
+		"technologies": map[string]interface{}{
+			"type": "array",
+			"items": map[string]interface{}{
+				"type": "object",
+				"properties": map[string]interface{}{
+					"technology": map[string]interface{}{
+						"type": "string",
+					},
+					"evidence": map[string]interface{}{
+						"type": "string",
+					},
+				},
+				"required": []string{
+					"technology",
+					"evidence",
+				},
+			},
+		},
+		"soft_skills": map[string]interface{}{
+			"type": "array",
+			"items": map[string]interface{}{
+				"type": "object",
+				"properties": map[string]interface{}{
+					"skill": map[string]interface{}{
+						"type": "string",
 					},
 					"evidence": map[string]interface{}{
 						"type": "string",
@@ -20,34 +91,17 @@ var ResumeDataSchema = map[string]interface{}{
 				},
 				"required": []string{
 					"skill",
-					"matched",
 					"evidence",
 				},
 			},
 		},
-		"relevant_experience": map[string]interface{}{
-			"type": "array",
-			"items": map[string]interface{}{
-				"type": "string",
-			},
-		},
-		"relevant_projects": map[string]interface{}{
-			"type": "array",
-			"items": map[string]interface{}{
-				"type": "string",
-			},
-		},
-		"ats_keywords": map[string]interface{}{
-			"type": "array",
-			"items": map[string]interface{}{
-				"type": "string",
-			},
-		},
 	},
 	"required": []string{
-		"skill_matches",
-		"relevant_experience",
-		"relevant_projects",
-		"ats_keywords",
+		"education",
+		"experience",
+		"skills",
+		"projects",
+		"technologies",
+		"soft_skills",
 	},
 }
